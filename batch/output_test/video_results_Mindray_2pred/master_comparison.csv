@@ -1,0 +1,97 @@
+id_video;doctor;alines;alines_auto;blines;blines_auto;confluent-;confluent-_auto;confluent+;confluent+_auto;effusion;effusion_auto;consolidation;consolidation_auto;;Comentarios
+1_L1;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;Brillo alto, textura en profundidad
+1_L2;Dr. Tung-Chen;1;1;0;1;1;0;0;0;0;0;0;0;;corazon
+1_L3;Dr. Tung-Chen;1;1;0;1;1;0;0;0;0;0;0;0;;movimiento sonda, brillo alto, textura en profundidad
+1_L4;Dr. Tung-Chen;1;1;1;1;0;0;0;0;0;0;0;1;;movimiento sonda, brollo, textura
+1_L5;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+1_L6;Dr. Tung-Chen;1;1;0;1;1;0;0;0;0;0;1;0;;bline aislada?
+1_R1;Dr. Tung-Chen;0;1;0;1;1;0;0;0;0;0;0;1;;consol?
+1_R2;Dr. Tung-Chen;1;1;0;1;1;0;0;0;0;0;0;0;;
+1_R3;Dr. Tung-Chen;0;1;0;0;0;1;1;0;0;0;0;1;;aline?, revisar postprocess
+1_R4;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;revisar postprocess, textura profundidad
+1_R5;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;revisar postprocess, textura profundidad
+1_R6;Dr. Tung-Chen;1;1;0;0;0;1;0;0;1;0;1;0;;blines? Movimiento, no derrame
+2_L1;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+2_L2;Dr. Tung-Chen;1;1;1;1;0;0;0;0;0;0;0;0;;
+2_L3;Dr. Tung-Chen;0;1;1;0;0;0;0;0;0;0;0;0;;
+2_L4;Dr. Tung-Chen;1;1;0;0;1;0;0;0;0;0;0;0;;
+2_L5;Dr. Tung-Chen;0;0;0;0;1;0;0;0;0;0;0;0;;
+2_L6;Dr. Tung-Chen;0;1;0;0;0;0;1;0;1;0;0;0;;
+2_R1;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+2_R2;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+2_R3;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+2_R4;Dr. Tung-Chen;1;1;1;0;0;0;0;0;0;0;0;0;;
+2_R5;Dr. Tung-Chen;0;1;0;0;1;0;0;0;0;0;0;0;;
+2_R6;Dr. Tung-Chen;0;0;0;1;0;0;1;0;1;0;0;0;;
+3_L1;Dr. Tung-Chen;0;1;1;1;0;0;0;0;0;0;0;0;;
+3_L2;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+3_L3;Dr. Tung-Chen;0;1;1;1;0;0;0;0;0;0;0;1;;
+3_L4;Dr. Tung-Chen;1;1;0;0;0;1;0;0;1;0;0;0;;
+3_L5;Dr. Tung-Chen;0;1;0;0;0;0;0;0;1;0;0;0;;
+3_L6;Dr. Tung-Chen;0;0;0;0;1;0;0;0;1;0;0;0;;
+3_R1;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;1;;
+3_R2;Dr. Tung-Chen;1;1;1;1;0;0;0;0;0;0;0;0;;
+3_R3;Dr. Tung-Chen;0;1;0;1;1;0;0;0;0;0;0;0;;
+3_R4;Dr. Tung-Chen;1;1;0;0;0;1;0;0;1;0;0;1;;
+3_R5;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+3_R6;Dr. Tung-Chen;0;0;0;0;1;0;0;0;1;0;1;0;;
+4_L1;Dr. Tung-Chen;0;0;0;1;0;0;1;0;0;0;0;1;;
+4_L2;Dr. Tung-Chen;1;1;1;1;0;0;0;0;0;0;0;0;;
+4_L3;Dr. Tung-Chen;0;1;0;1;0;0;1;0;0;0;0;0;;
+4_L4;Dr. Tung-Chen;0;1;0;1;1;0;0;0;1;0;0;0;;
+4_L5;Dr. Tung-Chen;0;1;1;1;0;0;0;0;0;0;0;0;;
+4_L6;Dr. Tung-Chen;0;1;0;1;0;0;0;0;1;0;1;1;;
+4_R1;Dr. Tung-Chen;0;1;0;0;0;1;1;0;0;0;0;1;;
+4_R2;Dr. Tung-Chen;0;0;0;1;0;0;1;0;0;0;0;1;;
+4_R3;Dr. Tung-Chen;0;1;0;1;1;0;0;0;0;0;0;1;;
+4_R4;Dr. Tung-Chen;0;0;0;0;0;1;1;0;1;0;0;1;;
+4_R5;Dr. Tung-Chen;0;1;1;0;0;0;0;0;0;0;0;0;;
+4_R6;Dr. Tung-Chen;0;1;0;1;0;0;0;0;1;0;1;0;;
+5_L1;Dr. Tung-Chen;0;1;0;0;0;0;1;0;0;0;0;0;;
+5_L2;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+5_L3;Dr. Tung-Chen;0;1;0;1;0;0;1;0;0;0;0;0;;
+5_L4;Dr. Tung-Chen;0;0;0;0;0;0;0;0;1;0;1;0;;
+5_L5;Dr. Tung-Chen;0;1;0;0;0;0;1;0;0;0;0;0;;
+5_L6;Dr. Tung-Chen;0;0;0;1;0;0;0;0;1;0;0;0;;
+5_R1;Dr. Tung-Chen;0;1;0;0;0;1;1;0;0;0;0;0;;
+5_R2;Dr. Tung-Chen;0;1;0;1;0;0;1;0;0;0;0;0;;
+5_R3;Dr. Tung-Chen;1;1;0;0;1;1;0;0;0;0;0;0;;
+5_R4;Dr. Tung-Chen;0;1;0;0;0;1;1;0;1;0;0;1;;
+5_R5;Dr. Tung-Chen;0;1;0;1;0;0;1;0;0;0;0;0;;
+5_R6;Dr. Tung-Chen;0;0;0;1;0;0;0;0;1;0;0;1;;
+6_L1;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+6_L2;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+6_L3;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;1;;
+6_L4;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+6_L5;Dr. Tung-Chen;1;0;0;0;0;0;0;0;0;0;0;0;;
+6_L6;Dr. Tung-Chen;0;1;0;0;0;1;0;0;1;0;1;1;;
+6_R1;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+6_R2;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+6_R3;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+6_R4;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+6_R5;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+6_R6;Dr. Tung-Chen;0;1;0;0;0;1;0;0;1;0;1;1;;
+7_L1;Dr. Tung-Chen;1;1;0;0;0;1;0;0;0;0;0;1;;
+7_L2;Dr. Tung-Chen;1;1;0;0;0;1;0;0;0;0;0;0;;
+7_L3;Dr. Tung-Chen;0;1;0;1;1;0;0;0;0;0;0;0;;
+7_L4;Dr. Tung-Chen;0;1;0;0;0;1;1;0;0;0;0;1;;
+7_L5;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+7_L6;Dr. Tung-Chen;0;0;0;0;0;0;0;0;1;0;1;0;;
+7_R1;Dr. Tung-Chen;0;1;1;1;0;0;0;0;0;0;0;1;;
+7_R2;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+7_R3;Dr. Tung-Chen;0;1;1;0;0;0;0;0;0;0;0;0;;
+7_R4;Dr. Tung-Chen;0;0;0;1;0;0;0;0;1;0;0;0;;
+7_R5;Dr. Tung-Chen;0;0;0;0;0;1;1;0;0;0;0;1;;
+7_R6;Dr. Tung-Chen;0;1;0;0;1;0;0;1;1;0;1;0;;
+8_L1;Dr. Tung-Chen;1;1;1;0;0;1;0;0;0;0;0;1;;
+8_L2;Dr. Tung-Chen;1;1;0;0;0;1;0;0;0;0;0;0;;
+8_L3;Dr. Tung-Chen;1;1;0;0;0;0;0;0;0;0;0;0;;
+8_L4;Dr. Tung-Chen;0;1;1;1;0;0;0;0;1;0;0;0;;
+8_L5;Dr. Tung-Chen;0;1;1;0;0;1;0;0;0;0;0;0;;
+8_L6;Dr. Tung-Chen;0;0;1;0;0;0;0;0;1;0;0;0;;
+8_R1;Dr. Tung-Chen;0;0;1;0;0;1;0;0;0;0;0;0;;
+8_R2;Dr. Tung-Chen;1;1;0;1;1;0;0;0;0;0;0;0;;
+8_R3;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;1;;
+8_R4;Dr. Tung-Chen;1;1;0;1;0;0;0;0;0;0;0;0;;
+8_R5;Dr. Tung-Chen;1;1;1;0;0;0;0;0;0;0;0;0;;
+8_R6;Dr. Tung-Chen;0;1;0;0;1;0;0;0;1;0;0;0;;
